@@ -1,0 +1,15 @@
+.DS_Store
+node_modules/
+coverage/
+dist/
+
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+id_rsa
+id_ed25519
