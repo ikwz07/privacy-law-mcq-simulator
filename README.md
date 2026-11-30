@@ -4,6 +4,9 @@ A lightweight, local-first MCQ simulator for **Advanced Foundations of Law and
 Privacy Regulation**. It runs as a static website; no build step or external
 service is required.
 
+**Try it online:**
+[Open the live simulator](https://ikwz07.github.io/privacy-law-mcq-simulator/)
+
 ## Run it
 
 Open `index.html` in a modern browser, or serve this directory with any static
