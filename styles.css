@@ -1957,7 +1957,9 @@ summary:focus-visible {
 }
 
 .answer-option {
+  color: #3e4c42;
   font-size: 12px;
+  font-weight: 500;
 }
 .answer-feedback p,
 .library-answer,
