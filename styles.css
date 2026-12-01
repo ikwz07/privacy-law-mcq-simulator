@@ -1880,3 +1880,95 @@ summary:focus-visible {
     animation-iteration-count: 1 !important;
   }
 }
+
+.nav-caption,
+.side-progress-label,
+.side-progress p,
+.sidebar-note,
+.crumb,
+.today-label,
+.eyebrow,
+.index-small,
+.index-caption,
+.index-stamp,
+.metric-label,
+.metric-detail,
+.mode-description,
+.mode-link,
+.chapter-num,
+.chapter-bottom,
+.source-note,
+.setup-card p,
+.setup-count,
+.exam-size-row,
+.session-mode,
+.session-index span,
+.question-meta,
+.question-footnote,
+.action-hint,
+.rate-button span,
+.result-hero p,
+.result-count,
+.result-item-body > p,
+.result-explanation,
+.library-count,
+.review-state,
+.source-reference,
+.case-number,
+.case-toggle,
+.timeline-item p,
+.search-box input::placeholder,
+.library-tools select {
+  color: #626d65;
+  font-weight: 500;
+}
+
+.nav-caption,
+.sidebar-note,
+.crumb,
+.today-label,
+.eyebrow,
+.index-small,
+.index-caption,
+.index-stamp,
+.metric-label,
+.metric-detail,
+.mode-description,
+.mode-link,
+.chapter-bottom,
+.source-note,
+.setup-card p,
+.setup-count,
+.exam-size-row,
+.session-mode,
+.question-meta,
+.action-hint,
+.result-hero p,
+.result-count,
+.result-item-body > p,
+.result-explanation,
+.library-count,
+.review-state,
+.source-reference,
+.case-number,
+.case-toggle,
+.timeline-item p {
+  font-size: 10px;
+}
+
+.answer-option {
+  font-size: 12px;
+}
+.answer-feedback p,
+.library-answer,
+.library-item details summary {
+  font-size: 11px;
+}
+.question-footnote {
+  font-size: 9px;
+}
+.topic-chip {
+  color: #45624d;
+  font-size: 9px;
+  font-weight: 600;
+}
